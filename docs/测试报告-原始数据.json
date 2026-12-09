@@ -1,0 +1,210 @@
+﻿{
+  "generatedAt": "2026-12-09T13:25:11.4285632+08:00",
+  "machine": "LIU_LEGION",
+  "os": "Microsoft Windows NT 10.0.26200.0",
+  "framework": "8.0.34",
+  "summary": {
+    "passed": 28,
+    "failed": 0,
+    "skipped": 0,
+    "total": 28
+  },
+  "results": [
+    {
+      "name": "WAV \u65F6\u957F\u8BFB\u53D6\u6B63\u786E",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u865A\u62DF\u58F0\u5361\u540D\u79F0\u8BC6\u522B",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u58F0\u9053\u77E9\u9635\uFF1A\u7ACB\u4F53\u58F0\u8F6C\u5355\u58F0\u9053",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u58F0\u9053\u77E9\u9635\uFF1A\u5355\u58F0\u9053\u8F6C\u7ACB\u4F53\u58F0",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A100 \u6761\u5F55\u97F3\u72EC\u7ACB\u4FDD\u5B58\u4E14\u4E0D\u8986\u76D6",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.2
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A\u91CD\u542F\u540E\u5386\u53F2\u5F55\u97F3\u4ECD\u7136\u5B58\u5728",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.01
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A\u91CD\u547D\u540D\u4F1A\u540C\u6B65\u4FEE\u6539\u6587\u4EF6\u4E14\u4E0D\u8986\u76D6",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A\u5220\u9664\u4E00\u6761\u4E0D\u5F71\u54CD\u5176\u4ED6\u5F55\u97F3",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.01
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A\u5916\u90E8\u653E\u5165\u7684 WAV \u4F1A\u88AB\u5BFC\u5165",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u5F55\u97F3\u5E93\uFF1A\u635F\u574F\u7684\u7D22\u5F15\u6587\u4EF6\u4E0D\u4F1A\u4E22\u5F55\u97F3",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u8BBE\u7F6E\u6301\u4E45\u5316",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.01
+    },
+    {
+      "name": "\u635F\u574F\u7684 WAV \u4E0D\u4F1A\u5F71\u54CD\u5F55\u97F3\u5E93\u52A0\u8F7D",
+      "category": "unit",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u865A\u62DF\u58F0\u5361\u68C0\u6D4B\uFF1ACABLE Input \u4E0E CABLE Output \u540C\u65F6\u5B58\u5728",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u5F55\u5236 20 \u4E2A\u72EC\u7ACB\u6587\u4EF6\uFF1A\u6587\u4EF6\u540D\u4E0D\u8986\u76D6\uFF0C\u6BCF\u6BB5\u90FD\u5F55\u5230\u4E86\u771F\u5B9E\u58F0\u97F3",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 42.62
+    },
+    {
+      "name": "\u968F\u673A\u64AD\u653E\u7B2C 15 \u6761\u5F55\u97F3\uFF1A\u672C\u5730\u626C\u58F0\u5668\u771F\u5B9E\u53D1\u58F0\uFF0C\u8FDB\u5EA6\u524D\u8FDB",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 1.95
+    },
+    {
+      "name": "\u53CC\u8DEF\u64AD\u653E\u7B2C 3 \u6761\u5F55\u97F3\uFF1A\u672C\u5730\u4E0E\u865A\u62DF\u9EA6\u514B\u98CE\u540C\u65F6\u6536\u5230\u58F0\u97F3",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 2.13
+    },
+    {
+      "name": "\u4EC5\u865A\u62DF\u9EA6\u514B\u98CE\u64AD\u653E\u7B2C 20 \u6761\u5F55\u97F3\uFF1ACABLE Output \u6709\u58F0\u97F3\uFF0C\u672C\u673A\u626C\u58F0\u5668\u5B89\u9759",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 2.03
+    },
+    {
+      "name": "\u9759\u97F3\u6309\u94AE\uFF1A\u865A\u62DF\u9EA6\u514B\u98CE\u7ACB\u5373\u505C\u6B62\u53D1\u9001\u58F0\u97F3",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 2.8
+    },
+    {
+      "name": "\u865A\u62DF\u9EA6\u514B\u98CE\u97F3\u91CF\u72EC\u7ACB\u53EF\u8C03\uFF0C\u4E14\u4E0D\u5F71\u54CD\u672C\u5730\u76D1\u542C",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 3.05
+    },
+    {
+      "name": "\u6682\u505C\u540E\u865A\u62DF\u9EA6\u514B\u98CE\u4E0D\u518D\u53D1\u9001\uFF0C\u7EE7\u7EED\u540E\u6062\u590D\u64AD\u653E",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 3.8
+    },
+    {
+      "name": "\u505C\u6B62\u64AD\u653E\u540E\u672C\u5730\u4E0E\u865A\u62DF\u9EA6\u514B\u98CE\u90FD\u6062\u590D\u5B89\u9759",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 2.88
+    },
+    {
+      "name": "\u8FDE\u7EED\u5207\u6362 10 \u6761\u5F55\u97F3\uFF1A\u65E0\u5361\u6B7B\u3001\u65E0\u6B8B\u7559\u58F0\u97F3\uFF0C\u6700\u7EC8\u4ECD\u80FD\u6B63\u5E38\u64AD\u653E",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 12.22
+    },
+    {
+      "name": "\u5173\u95ED\u5E76\u91CD\u65B0\u6253\u5F00\uFF1A20 \u6761\u5386\u53F2\u5F55\u97F3\u5168\u90E8\u5B58\u5728",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u91CD\u547D\u540D\u548C\u5220\u9664\u5F55\u97F3\uFF1A\u4E92\u4E0D\u5F71\u54CD\uFF0C\u6587\u4EF6\u540C\u6B65\u53D8\u5316",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0
+    },
+    {
+      "name": "\u635F\u574F\u7684 WAV \u6587\u4EF6\u7ED9\u51FA\u53CB\u597D\u9519\u8BEF\u800C\u4E0D\u662F\u5D29\u6E83",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.78
+    },
+    {
+      "name": "\u8F93\u51FA\u8BBE\u5907\u4E0D\u5B58\u5728\u65F6\u7ED9\u51FA\u660E\u786E\u9519\u8BEF",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 0.74
+    },
+    {
+      "name": "\u5F55\u97F3\u8FC7\u7A0B\u4E2D\u5173\u95ED\u8F6F\u4EF6\uFF1A\u5DF2\u5F55\u5185\u5BB9\u4ECD\u4F1A\u4FDD\u5B58\u4E3A\u53EF\u64AD\u653E\u7684 WAV",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 1.56
+    },
+    {
+      "name": "\u957F\u65F6\u95F4\u5F55\u97F3\uFF0860 \u79D2\uFF09\u7A33\u5B9A\uFF0C\u65F6\u957F\u4E0E\u6587\u4EF6\u5B8C\u6574",
+      "category": "audio",
+      "status": "pass",
+      "detail": null,
+      "durationSeconds": 60.05
+    }
+  ]
+}

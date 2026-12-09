@@ -1,0 +1,48 @@
+<Window x:Class="SoundClip.App.Dialogs.MessageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SoundClip"
+        Style="{StaticResource AppWindow}"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        ResizeMode="NoResize" SizeToContent="WidthAndHeight" ShowInTaskbar="False"
+        Width="460" MaxWidth="560" MaxHeight="520"
+        MouseLeftButtonDown="OnDrag" KeyDown="OnKeyDown">
+    <Border Margin="14" CornerRadius="16" Background="{StaticResource SurfaceBrush}"
+            BorderBrush="{StaticResource BorderStrongBrush}" BorderThickness="1" Padding="22">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="30" ShadowDepth="0" Opacity="0.55" Color="Black" />
+        </Border.Effect>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border x:Name="IconBackground" Width="34" Height="34" CornerRadius="10"
+                        Background="{StaticResource DangerSoftBrush}" VerticalAlignment="Top">
+                    <TextBlock x:Name="IconGlyph" Text="&#xE783;" FontFamily="Segoe MDL2 Assets" FontSize="16"
+                               Foreground="{StaticResource DangerBrush}" HorizontalAlignment="Center"
+                               VerticalAlignment="Center" />
+                </Border>
+                <TextBlock x:Name="TitleText" Grid.Column="1" Text="提示" FontSize="16" FontWeight="SemiBold"
+                           Margin="12,0,12,0" VerticalAlignment="Center" TextWrapping="Wrap" MaxWidth="340" />
+                <Button Grid.Column="2" Style="{StaticResource IconButton}" Content="&#xE711;"
+                        Click="OnCloseClick" VerticalAlignment="Top" ToolTip="关闭" />
+            </Grid>
+
+            <TextBlock x:Name="MessageText" Grid.Row="1" Text="" FontSize="13"
+                       Foreground="{StaticResource TextMutedBrush}" TextWrapping="Wrap" MaxWidth="470"
+                       Margin="0,14,0,0" LineHeight="21" />
+
+            <Button Grid.Row="2" Content="知道了" Style="{StaticResource PrimaryButton}"
+                    HorizontalAlignment="Right" Margin="0,20,0,0" Click="OnCloseClick" />
+        </Grid>
+    </Border>
+</Window>

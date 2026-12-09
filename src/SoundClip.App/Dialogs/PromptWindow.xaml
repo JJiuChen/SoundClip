@@ -1,0 +1,47 @@
+<Window x:Class="SoundClip.App.Dialogs.PromptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SoundClip"
+        Style="{StaticResource AppWindow}"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        ResizeMode="NoResize" SizeToContent="WidthAndHeight" ShowInTaskbar="False"
+        Width="480" MaxWidth="580"
+        MouseLeftButtonDown="OnDrag" KeyDown="OnKeyDown">
+    <Border Margin="14" CornerRadius="16" Background="{StaticResource SurfaceBrush}"
+            BorderBrush="{StaticResource BorderStrongBrush}" BorderThickness="1" Padding="22">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="30" ShadowDepth="0" Opacity="0.55" Color="Black" />
+        </Border.Effect>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="TitleText" Text="重命名" FontSize="16" FontWeight="SemiBold"
+                           VerticalAlignment="Center" TextWrapping="Wrap" />
+                <Button Grid.Column="1" Style="{StaticResource IconButton}" Content="&#xE711;"
+                        Click="OnCancelClick" VerticalAlignment="Top" ToolTip="关闭" />
+            </Grid>
+
+            <TextBlock x:Name="MessageText" Grid.Row="1" FontSize="12" Foreground="{StaticResource TextMutedBrush}"
+                       TextWrapping="Wrap" Margin="0,8,0,0" />
+
+            <TextBox x:Name="InputBox" Grid.Row="2" Style="{StaticResource AppTextBox}" Margin="0,14,0,0"
+                     MaxLength="80" />
+
+            <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+                <Button Content="取消" Style="{StaticResource GhostButton}" Click="OnCancelClick" MinWidth="84" />
+                <Button Content="确定" Style="{StaticResource PrimaryButton}" Click="OnConfirmClick"
+                        Margin="10,0,0,0" MinWidth="96" IsDefault="True" />
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
